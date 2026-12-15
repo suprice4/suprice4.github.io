@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prince Jason Capendit portfolio</title>
+<meta name="claude:search" content="A personal portfolio site for an IT student who builds backend systems and studies cybersecurity. It shows a capstone case study with an architecture drawing, personal projects, penetration-testing lab write-ups and a skills list. Clean white and black layout with a yellow accent, like a developer portfolio or personal website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#ececea);--mute:light-dark(#555,#a9a9a4);--con:light-dark(#d8d8d4,#2a2a28);--line:light-dark(#111,#ececea);--y:#ffe600;--yi:#111}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:500;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+h3{font-size:21px;line-height:1.2}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.lede{color:var(--mute);font-size:18px;margin-bottom:28px}
+.tag{display:inline-block;font-size:13.5px;padding:3px 9px;border:1px solid var(--line);border-radius:99px;margin:0 6px 6px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--con)}
+nav .in{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-weight:700;margin-right:auto}
+nav a{text-decoration:none;font-size:15.5px;padding:8px 0}
+@media(max-width:600px){nav{position:static}nav b{width:100%}nav .in{gap:4px 16px}}
+nav a:hover,nav a:focus-visible{text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:3px}
+</style>
+<nav><div class="in"><b>Prince Jason Capendit</b><a href="#capstone">Capstone</a><a href="#projects">Projects</a><a href="#security">Security labs</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.2vw,58px);margin-bottom:18px}
+.hero .hi{background:var(--y);color:var(--yi);padding:0 6px}
+.hero p{font-size:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--line);text-decoration:none;font-weight:500}
+.btn.p{background:var(--ink);color:var(--bg)}
+.btn:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.fig{background:var(--con);padding:clamp(12px,2vw,24px)}
+.fig svg{width:100%;height:auto;display:block}
+.fig small{display:block;color:var(--mute);margin-top:8px;font-size:13.5px}
+@media(max-width:860px){.hero .in{grid-template-columns:1fr}}
+</style>
+<header class="band hero"><div class="in">
+<div>
+<h1>I build backend systems that are hard to break.</h1>
+<p>Final-year BS Information Technology student at Cebu Institute of Technology – University, graduating January 2027. I write Java and TypeScript APIs, and I'm training in cybersecurity through hands-on penetration-testing labs.</p>
+<p>Open to internships in <span class="hi">software development</span> and <span class="hi">cybersecurity</span>.</p>
+<div class="cta"><a class="btn p" href="#capstone">See my capstone</a><a class="btn" href="https://github.com/suprice4">GitHub</a></div>
+</div>
+<figure class="fig" style="margin:0">
+<svg viewBox="0 0 640 400" role="img" aria-label="EduAsset architecture: React web app calls a Spring Boot API through JWT login and role checks, which writes to PostgreSQL with an append-only audit log">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<g fill="none" stroke="currentColor" stroke-width="2" color="var(--ink)" style="color:var(--ink)">
+<!-- browser -->
+<rect x="20" y="40" width="170" height="130" rx="6" fill="var(--bg)"/>
+<line x1="20" y1="62" x2="190" y2="62"/>
+<circle cx="34" cy="51" r="3.5" fill="currentColor"/><circle cx="46" cy="51" r="3.5" fill="currentColor"/>
+<rect x="36" y="78" width="70" height="10" fill="var(--con)" stroke="none"/>
+<rect x="36" y="96" width="138" height="8" fill="var(--con)" stroke="none"/>
+<rect x="36" y="110" width="110" height="8" fill="var(--con)" stroke="none"/>
+<rect x="36" y="132" width="60" height="22" fill="var(--y)" stroke="none"/>
+<!-- qr phone -->
+<rect x="64" y="236" width="84" height="138" rx="12" fill="var(--bg)"/>
+<rect x="84" y="268" width="44" height="44" fill="var(--bg)"/>
+<path d="M88 272h12v12h-12zM112 272h12v12h-12zM88 296h12v12h-12zM112 300h6v8h6M106 290h6" stroke-width="2.5"/>
+<!-- api -->
+<rect x="250" y="110" width="160" height="180" rx="6" fill="var(--bg)"/>
+<rect x="250" y="110" width="160" height="38" rx="6" fill="var(--ink)"/>
+<rect x="266" y="164" width="128" height="30" fill="var(--y)" stroke="none"/>
+<rect x="266" y="204" width="128" height="30" fill="var(--con)" stroke="none"/>
+<rect x="266" y="244" width="128" height="30" fill="var(--con)" stroke="none"/>
+<!-- shield -->
+<path d="M330 66l26 10v18c0 16-11 26-26 32-15-6-26-16-26-32V76z" fill="var(--bg)"/>
+<path d="M318 94l9 9 16-18"/>
+<!-- db -->
+<ellipse cx="545" cy="120" rx="62" ry="16" fill="var(--bg)"/>
+<path d="M483 120v130c0 9 28 16 62 16s62-7 62-16V120" fill="var(--bg)"/>
+<ellipse cx="545" cy="120" rx="62" ry="16"/>
+<path d="M483 165c0 9 28 16 62 16s62-7 62-16M483 210c0 9 28 16 62 16s62-7 62-16"/>
+<!-- audit log -->
+<rect x="490" y="296" width="112" height="78" fill="var(--bg)"/>
+<path d="M502 314h88M502 330h88M502 346h88M502 362h60" stroke-width="1.5"/>
+<rect x="566" y="282" width="22" height="18" rx="3" fill="var(--ink)"/>
+<path d="M570 282v-6a7 7 0 0 1 14 0v6"/>
+<!-- arrows -->
+<path d="M192 105 C 220 105, 225 160, 246 165" marker-end="url(#ar)"/>
+<path d="M150 300 C 200 300, 215 240, 246 230" marker-end="url(#ar)"/>
+<path d="M412 190 C 440 190, 450 170, 479 168" marker-end="url(#ar)"/>
+<path d="M545 270 L 545 292" marker-end="url(#ar)" stroke-dasharray="4 4"/>
+</g>
+<g font-family="Hanken Grotesk, sans-serif" font-size="14" fill="var(--ink)">
+<text x="20" y="30" font-weight="700">React web app</text>
+<text x="158" y="392" text-anchor="end">QR scans</text>
+<text x="330" y="134" text-anchor="middle" fill="var(--bg)" font-weight="700">Spring Boot API</text>
+<text x="330" y="184" text-anchor="middle" fill="#111">JWT login</text>
+<text x="330" y="224" text-anchor="middle">Role checks · 5 roles</text>
+<text x="330" y="264" text-anchor="middle">Fraud detection</text>
+<text x="545" y="94" text-anchor="middle" font-weight="700">PostgreSQL</text>
+<text x="480" y="352" text-anchor="end">Append-only</text>
+<text x="480" y="370" text-anchor="end">audit log</text>
+</g>
+</svg>
+<small>How my capstone, EduAsset, fits together. I built the API and database side.</small>
+</figure>
+</div></header>
+
+<style>
+.cap{background:var(--ink);color:var(--bg)}
+.cap .lede{color:light-dark(#bdbdb8,#555)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:8px 0 36px;background:light-dark(#333,#bbb)}
+.stats div{background:var(--ink);padding:18px 16px}
+.stats b{display:block;font-size:clamp(30px,4vw,44px);font-weight:500;line-height:1}
+.stats b.y{color:var(--y)}
+.stats span{font-size:14.5px}
+.stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.stories h3{margin-bottom:10px}
+.stories p{font-size:15.5px}
+.k{font-size:13.5px;margin-bottom:8px;display:block}
+.k::before{content:"";display:inline-block;width:10px;height:10px;background:var(--y);margin-right:8px}
+.cap .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-bottom:36px}
+.cap .tag{border-color:var(--bg)}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:40px}
+.shots figure{margin:0}
+.shots img,.proj img{width:100%;height:auto;display:block;border:1px solid light-dark(#444,#bbb)}
+.shots figcaption{font-size:14.5px;margin-top:8px;color:light-dark(#bdbdb8,#555)}
+@media(max-width:860px){.stories,.cap .row2{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.shots{grid-template-columns:1fr}}
+</style>
+<section class="band cap" id="capstone"><div class="in">
+<h2>EduAsset: an inventory system you can trust</h2>
+<p class="lede">Capstone project for CIT-U's Wildcat Innovation Labs · Backend developer, team of 4 · Completed and presented December 2026</p>
+<div class="row2">
+<div>
+<p>Labs lose track of equipment and supplies, and paper records make it easy for items to go missing without anyone noticing. EduAsset tracks every asset by QR code, forecasts when supplies will run out, controls how consumables are handed out, and flags suspicious activity for review.</p>
+<p>I was one of two backend developers. I built the API and database, split the backend work between us, and set up our Git pull-request workflow. Our frontend developer built the React app.</p>
+</div>
+<div>
+<span class="tag">Java 17</span><span class="tag">Spring Boot 3</span><span class="tag">Spring Security</span><span class="tag">JWT</span><span class="tag">BCrypt</span><span class="tag">PostgreSQL</span><span class="tag">Flyway</span><span class="tag">JUnit</span><span class="tag">OpenPDF</span>
+</div>
+</div>
+<div class="stats">
+<div><b class="y">300+</b><span>integration tests I wrote (team total about 490)</span></div>
+<div><b>5</b><span>user roles, each checked on every endpoint</span></div>
+<div><b>50%</b><span>surge over a lab's baseline that locks a request for review</span></div>
+<div><b>0</b><span>ways to edit or delete an audit record</span></div>
+</div>
+<div class="stories">
+<div><span class="k">Security</span><h3>An audit trail that can't be rewritten</h3><p>Every change is logged in the same database transaction as the action itself, so nothing changes without a record. Database triggers block edits and deletes on the log, and the app's own database account can only insert and read. When someone scans the wrong unit, that attempt is saved in a separate transaction before the error goes back, so undoing the failed request can't erase the evidence.</p></div>
+<div><span class="k">Security</span><h3>Locking down who sees what</h3><p>Login uses short-lived JWTs signed with a secret kept in environment variables, and passwords are hashed with BCrypt. An unknown email and a wrong password get the same error, so attackers can't find out which accounts exist. Each lab user only sees their own lab's data, and the lab always comes from the server's records, never from the request, so it can't be faked.</p></div>
+<div><span class="k">Engineering</span><h3>The rounding bug that would have over-ordered stock</h3><p>The forecast compares recent usage with the same weeks last term to predict days until a supply runs out, then raises reorder alerts and drafts a purchase requisition PDF. I did the math with exact fractions, not floating point, and that's how we caught a rounding error that would have told the lab to order more than it needed.</p></div>
+</div>
+<div class="shots">
+<figure><img src="img/edu-dashboard.webp" alt="EduAsset custodian dashboard showing items below restock, locked requisitions, turnovers awaiting approval, open audit flags and equipment health" loading="lazy" width="1400" height="674"><figcaption>Custodian dashboard: what needs a decision today across all four modules.</figcaption></figure>
+<figure><img src="img/edu-requisitions.webp" alt="Requisition review table with three requests locked for review at +60%, +160% and +700% over expected usage" loading="lazy" width="1400" height="668"><figcaption>Fraud detection at work: requests far above a lab's baseline are locked and flagged.</figcaption></figure>
+<figure><img src="img/edu-reorder.webp" alt="Reorder alerts table showing stock, daily burn rate, days to depletion and drafted purchase requisitions" loading="lazy" width="1400" height="669"><figcaption>Demand forecasting: burn rate, days to depletion and auto-drafted purchase requisitions.</figcaption></figure>
+<figure><img src="img/edu-ledger.webp" alt="Master ledger with a unit record panel showing the asset's QR code, status and delivery record" loading="lazy" width="1400" height="666"><figcaption>Master ledger: one unit, one record, one QR code, with status decided by the database.</figcaption></figure>
+</div>
+<p style="font-size:14px;margin-top:14px;color:light-dark(#bdbdb8,#555)">Screens built by our frontend developer on top of the API I worked on. Shown with demo data; not deployed publicly yet.</p>
+</div></section>
+
+<style>
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,32px)}
+.proj{border-top:3px solid var(--line);padding-top:16px}
+.proj h3{margin-bottom:4px}
+.proj .when{color:var(--mute);font-size:14.5px;margin-bottom:12px}
+.proj ul{margin:0 0 14px;padding-left:18px}
+.proj{display:flex;flex-direction:column}.proj .media{margin-top:auto;padding-top:14px;display:grid;gap:10px}
+.proj .duo{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:10px;align-items:start}
+.go{font-weight:700;text-decoration-thickness:2px;text-decoration-color:var(--y)}
+.small{font-size:14px;color:var(--mute);margin:0}
+.proj li{margin-bottom:6px;font-size:15.5px}
+@media(max-width:860px){.grid3{grid-template-columns:1fr}}
+</style>
+<section class="band" id="projects"><div class="in">
+<h2>Other projects</h2>
+<p class="lede">Things I've built on my own, from a deployed API to an ordering site for my family's business.</p>
+<div class="grid3">
+<article class="proj"><h3>LiftLog</h3><div class="when">Mobile workout tracker · Personal · Nov 2026 – present</div>
+<ul><li>iOS app for setting up training splits, logging sets and seeing last session's numbers. I use it for my own training.</li><li>NestJS REST API with Prisma, JWT login and Swagger docs, deployed live on Render.</li><li>GitHub Actions CI only deploys to production after tests pass, with separate dev and prod databases.</li></ul>
+<div><span class="tag">React Native</span><span class="tag">TypeScript</span><span class="tag">NestJS</span><span class="tag">PostgreSQL</span><span class="tag">GitHub Actions</span></div>
+<div class="media"><a class="go" href="https://liftlog-api-ddli.onrender.com/api/docs">Live API docs (Swagger)</a><p class="small">Hosted on Render's free plan, so the first visit can take about a minute to wake the server up.</p></div></article>
+<article class="proj"><h3>UniSell</h3><div class="when">Seller management system · Solo · Apr – Jul 2026</div>
+<ul><li>One place for online sellers on Shopee, Lazada and TikTok Shop to manage their business, instead of a separate tool per platform.</li><li>One Spring Boot REST API serving both a React web app and a native Android app.</li><li>Wrote the requirements spec, ERD, and use case, activity and sequence diagrams.</li></ul>
+<div><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">Android</span><span class="tag">PostgreSQL</span></div>
+<div class="media"><img src="img/unisell-activity.webp" alt="UniSell admin activity log listing successful and failed logins with timestamps" loading="lazy" width="1400" height="662"><div class="duo"><img src="img/unisell-products.webp" alt="UniSell web app for managing categories, platforms and products" loading="lazy" width="1400" height="665"><img src="img/unisell-android.webp" alt="UniSell Android app vendor dashboard for categories" loading="lazy" width="258" height="530"></div><p class="small">Admin activity log, product management on the web, and the Android app.</p></div></article>
+<article class="proj"><h3>Mama F Empanada</h3><div class="when">Online ordering app · Personal · Jul 2026 – present</div>
+<ul><li>Lets my family's empanada business take orders online: customers pick flavors, quantities, delivery and payment and see the total, without back-and-forth messages.</li><li>Back end organized into service, repository and validation layers for products, categories and orders.</li></ul>
+<div><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">Vercel</span></div>
+<div class="media"><div class="duo"><img src="img/mamaf-checkout.webp" alt="Mama F Empanada checkout confirmation with an order number and total" loading="lazy" width="1400" height="665"><img src="img/mamaf-alert.webp" alt="New order alert on the owner's phone with the order details and Confirm and Cancel buttons" loading="lazy" width="320" height="455"></div><p class="small">A placed order, and the alert the owner gets instantly, with buttons to confirm or cancel it.</p><a class="go" href="https://mama-f-empanada-ordering-system.vercel.app/">Visit the live site</a><p class="small">You can browse the site, but its free database is paused to save resources, so placing an order may not work right now.</p></div></article>
+</div>
+</div></section>
+
+<style>
+.sec{background:var(--con)}
+.labs{display:grid;gap:18px}
+.lab{background:var(--bg);padding:clamp(18px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:clamp(16px,3vw,36px)}
+.lab h3{margin-bottom:6px}
+.lab .when{color:var(--mute);font-size:14.5px;margin-bottom:14px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;margin-bottom:10px;font-size:15.5px}
+.steps li::before{content:counter(s);width:26px;height:26px;border:2px solid var(--line);display:grid;place-items:center;font-size:13.5px;font-weight:700}
+.def{background:var(--y);color:var(--yi);padding:16px 18px;align-self:start}
+.def h4{margin:0 0 8px;font-size:16px}
+.def ul{margin:0;padding-left:18px;font-size:15.5px}
+.def li{margin-bottom:5px}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+@media(max-width:860px){.lab{grid-template-columns:1fr}}
+</style>
+<section class="band sec" id="security"><div class="in">
+<h2>Security lab write-ups</h2>
+<p class="lede">From my Information Assurance and Security 2 labs, run in Kali Linux against Metasploitable2, a machine built to be vulnerable, on an isolated virtual network. For each attack, I wrote down how to stop it.</p>
+<div class="labs">
+
+<article class="lab"><div><h3>From an open FTP port to root access</h3><div class="when">Nmap · Metasploit · Meterpreter</div>
+<ol class="steps"><li>Found the target on the subnet and listed its open ports with an Nmap SYN scan.</li><li>Ran a version scan on port 21, which showed vsftpd, an FTP server release known to contain a backdoor.</li><li>Used the matching Metasploit exploit to open a session, which came back running as root.</li><li>Confirmed access by reading a test file I had planted on the target, then enumerated the OS, current user and running processes.</li></ol></div>
+<div class="def"><h4>How to stop it</h4><ul><li>Patch or replace software with known backdoors; version-scan your own hosts the way an attacker would.</li><li>Turn off services you don't need, like FTP.</li><li>Never run network services as root.</li></ul></div></article>
+
+<article class="lab"><div><h3>Guessing SSH logins with a wordlist</h3><div class="when">Metasploit ssh_login · SSH</div>
+<ol class="steps"><li>Built small username and password lists of common defaults.</li><li>Ran Metasploit's ssh_login scanner against port 22, set to stop at the first success.</li><li>It found a valid login where the username and password were the same, and I logged in over SSH.</li><li>Listed the kernel version, listening ports and local user accounts to plan next steps.</li></ol></div>
+<div class="def"><h4>How to stop it</h4><ul><li>Require strong, unique passwords and change every default account.</li><li>Use SSH keys and disable password and root login.</li><li>Rate-limit or lock out repeated failed logins.</li></ul></div></article>
+
+<article class="lab"><div><h3>Chaining web recon into remote code execution</h3><div class="when">Metasploit http_version · dir_scanner · php_cgi_arg_injection</div>
+<ol class="steps"><li>Fingerprinted the web server, operating system and PHP version on port 80.</li><li>Opened an exposed phpinfo page that revealed the full PHP configuration.</li><li>Scanned for directories and found phpMyAdmin, test and docs folders open to anyone.</li><li>Used the PHP-CGI argument injection exploit to get a Meterpreter session on the server.</li></ol></div>
+<div class="def"><h4>How to stop it</h4><ul><li>Remove phpinfo, test and admin pages from production servers.</li><li>Keep PHP patched and don't run it in CGI mode.</li><li>Hide version banners and restrict admin tools to trusted networks.</li></ul></div></article>
+
+<article class="lab"><div><h3>How a cloned login page steals passwords</h3><div class="when">SEToolkit credential harvester</div>
+<ol class="steps"><li>Cloned a real site's login page with SEToolkit and served it from my Kali machine.</li><li>Opened it from a separate Windows Server VM and typed in fake test credentials.</li><li>The credentials showed up on the attacker side in plain text, even though the page looked identical to the real one.</li></ol></div>
+<div class="def"><h4>How to stop it</h4><ul><li>Check the address bar and domain, not just how the page looks.</li><li>Use a password manager, which won't fill in passwords on a fake domain.</li><li>Turn on multi-factor authentication, so a stolen password alone isn't enough.</li></ul></div></article>
+
+</div>
+<p class="note">Also covered in these labs: Nikto web scans, DNS enumeration with dnsrecon, and OSINT with Shodan and theHarvester. All exercises were done only on lab machines or for authorized coursework.</p>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,4vw,56px)}
+.sk div{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--con)}
+.sk b{font-weight:700}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px);margin-top:36px}
+.creds h3{margin-bottom:10px}
+.creds ul{margin:0;padding-left:18px}
+.creds li{margin-bottom:6px}
+@media(max-width:860px){.sk,.creds{grid-template-columns:1fr}.sk div{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="band" id="skills"><div class="in">
+<h2>Skills and training</h2>
+<p class="lede">GWA 4.04 out of 5.00 at CIT-U.</p>
+<div class="sk">
+<div><b>Languages</b><span>Java, TypeScript, JavaScript, C, SQL, HTML, CSS</span></div>
+<div><b>Frameworks</b><span>Spring Boot, Spring Security, NestJS, React, React Native, Next.js, Prisma, Tailwind CSS</span></div>
+<div><b>Data and hosting</b><span>PostgreSQL (Supabase), MySQL, Flyway, Render, Vercel</span></div>
+<div><b>Practices</b><span>REST APIs, JWT, Git and pull requests, GitHub Actions CI/CD, JUnit, Jest, UML and ERD modeling</span></div>
+<div><b>Security tools</b><span>Kali Linux, Nmap, Metasploit, Nikto, dnsrecon, theHarvester, Shodan, SEToolkit</span></div>
+<div><b>Coursework</b><span>Information Assurance and Security 1 &amp; 2, Networking 1 &amp; 2, Systems Administration, Data Structures and Algorithms</span></div>
+</div>
+<div class="creds">
+<div><h3>Certifications</h3><ul><li>IBM SkillsBuild: Cybersecurity Fundamentals (2026)</li><li>IBM SkillsBuild: Network Protocol and Configuration (2026)</li><li>IBM SkillsBuild: Software and Operating Systems (2026)</li><li>IBM SkillsBuild: Hardware Components and Troubleshooting (2026)</li></ul></div>
+<div><h3>Seminars</h3><ul><li>Accenture Cybersecurity Mastery Program Roadshow (2026)</li><li>Accenture SAP Student Orientation (2026)</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.ct{background:var(--y);color:var(--yi)}
+.ct .in{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.ct h2{margin-bottom:8px}
+.ct p{margin:0}
+.ct .links{display:grid;gap:6px;font-size:18px}
+.ct a{text-decoration-thickness:2px}
+footer{padding:18px max(5vw,16px);font-size:14px;color:var(--mute)}
+</style>
+<section class="band ct" id="contact"><div class="in">
+<div><h2>Let's talk</h2><p>Based in Cebu, Philippines, and looking for an internship.</p></div>
+<div class="links"><span>Email: <a href="mailto:princecapendit@gmail.com">princecapendit@gmail.com</a></span><span>GitHub: <a href="https://github.com/suprice4">github.com/suprice4</a></span><span>TryHackMe: <a href="https://tryhackme.com/p/princejason.cape">princejason.cape</a></span></div>
+</div></section>
+<footer><div class="in">© 2026 Prince Jason Capendit</div></footer>
+
+</body></html>
